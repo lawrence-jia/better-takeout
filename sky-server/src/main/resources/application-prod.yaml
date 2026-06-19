@@ -1,0 +1,24 @@
+sky:
+  datasource:
+    driver-class-name: ${DB_DRIVER_CLASS_NAME:com.mysql.cj.jdbc.Driver}
+    host: ${DB_HOST:}
+    port: ${DB_PORT:3306}
+    database: ${DB_NAME:}
+    username: ${DB_USERNAME:}
+    password: ${DB_PASSWORD:}
+
+  redis:
+    host: ${REDIS_HOST:}
+    port: ${REDIS_PORT:6379}
+    database: ${REDIS_DATABASE:0}
+
+  jwt:
+    admin-secret-key: ${JWT_ADMIN_SECRET_KEY:}
+    admin-ttl: ${JWT_ADMIN_TTL:7200000}
+    admin-token-name: token
+    user-secret-key: ${JWT_USER_SECRET_KEY:}
+    user-ttl: ${JWT_USER_TTL:7200000}
+    user-token-name: authentication
+
+knife4j:
+  enable: false

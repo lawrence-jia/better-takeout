@@ -1,0 +1,47 @@
+sky:
+  datasource:
+    driver-class-name: ${DB_DRIVER_CLASS_NAME:com.mysql.cj.jdbc.Driver}
+    host: ${DB_HOST:127.0.0.1}
+    port: ${DB_PORT:3306}
+    database: ${DB_NAME:sky_take_out}
+    username: ${DB_USERNAME:}
+    password: ${DB_PASSWORD:}
+
+  redis:
+    host: ${REDIS_HOST:127.0.0.1}
+    port: ${REDIS_PORT:6379}
+    database: ${REDIS_DATABASE:1}
+
+  jwt:
+    admin-secret-key: ${JWT_ADMIN_SECRET_KEY:}
+    admin-ttl: ${JWT_ADMIN_TTL:7200000000}
+    admin-token-name: token
+    user-secret-key: ${JWT_USER_SECRET_KEY:}
+    user-ttl: ${JWT_USER_TTL:7200000000}
+    user-token-name: authentication
+
+  wechat:
+    appid: ${WECHAT_APPID:}
+    secret: ${WECHAT_SECRET:}
+    mchid: ${WECHAT_MCHID:}
+    mch-serial-no: ${WECHAT_MCH_SERIAL_NO:}
+    private-key-file-path: ${WECHAT_PRIVATE_KEY_FILE_PATH:}
+    api-v3-key: ${WECHAT_API_V3_KEY:}
+    we-chat-pay-cert-file-path: ${WECHAT_PAY_CERT_FILE_PATH:}
+    notify-url: ${WECHAT_NOTIFY_URL:}
+    refund-notify-url: ${WECHAT_REFUND_NOTIFY_URL:}
+
+  shop:
+    address: ${SHOP_ADDRESS:}
+
+  baidu:
+    ak: ${BAIDU_AK:}
+
+  alioss:
+    endpoint: ${ALIOSS_ENDPOINT:}
+    access-key-id: ${ALIOSS_ACCESS_KEY_ID:}
+    access-key-secret: ${ALIOSS_ACCESS_KEY_SECRET:}
+    bucket-name: ${ALIOSS_BUCKET_NAME:}
+
+knife4j:
+  enable: true
